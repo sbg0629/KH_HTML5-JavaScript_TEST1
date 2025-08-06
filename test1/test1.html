@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../test1_html/test1.css">
+    <title>HTME5&JAVASCRIPT 손봉균</title>
+    <!-- <script>
+        function fn_rowspan(rowspan){
+            $("."+rowspan).each(function(){
+                var rows = $("."+rowspan+":contains('"+$(tihs).text()+"')");
+                if(rows.length >1){
+                    rows.eq(0).attr("rowspan",rows.length);
+                    rows.not(":eq(0)").remove();
+                }
+            });
+        }
+    </script> -->
+</head>
+    
+
+<body>
+    <section>
+        <table>
+            <tr class="header">
+                <th colspan="5">IT시간표</th>
+
+            </tr>
+            <tr>
+                <th></th>
+                <th>401호</th>
+                <th>402호</th>
+                <th>403호</th>
+                <th>404호</th>
+            </tr>
+            <tr>
+                <th>09:00-12:00</th>
+                <td class="rowspan" rowspan="4"><strong>공<br>사<br>중</strong></td>
+                <td>PYTHON 기초</td>
+                <td rowspan="2">네트워크보안
+                    <br>실무자양성
+                </td>
+                <td>보충훈련 과정<br>
+                    (OS/네트워크)
+                </td>
+            </tr>
+            <tr>
+                <th>12:30-15:30</th>
+                <!-- <td>사</td> -->
+                <td>JAVA</td>
+                <!-- <td>실무자양성</td> -->
+                <td>보충훈련 과정<br>
+                    (언어계열)
+                </td>
+            </tr>
+            <tr>
+                <th>15:30-18:30</th>
+                <!-- <td>중</td> -->
+                <td>C언어</td>
+                <td rowspan="2">가상화 시스템
+                    <br>엔지니어 실무자 양성
+                </td>
+                <td>리눅스</td>
+            </tr>
+            <tr>
+                <th>19:00-22:00</th>
+                <td>PYTHON_WEB</td>
+                <!-- <td>엔지니어 실무자 양성</td> -->
+                <td>서버</td>
+
+            </tr>
+        </table>
+    </section>
+</body>
+
+</html>

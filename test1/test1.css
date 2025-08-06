@@ -1,0 +1,16 @@
+@charset 'utf-8';
+
+table{
+    border: 1px solid black;
+}
+td,tr,th{
+    border: 1px solid black;
+}
+
+.rowspan{
+   text-align: center;
+   line-height: 50px;
+}
+/* .header{
+   
+} */
